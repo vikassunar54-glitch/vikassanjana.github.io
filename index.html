@@ -579,7 +579,7 @@
       background: var(--ivory-card);
       border: 1.5px solid var(--border-gold);
       border-radius: 16px;
-      padding: 15px 14px;
+      padding: 15px 12px;
       text-align: center;
       box-shadow: 0 8px 22px -10px rgba(88, 8, 20, 0.12);
     }
@@ -616,21 +616,26 @@
       font-size: clamp(0.84rem, 3.6vw, 0.98rem);
       font-weight: 600;
       color: var(--ink);
-      line-height: 1.48;
+      line-height: 1.5;
       max-width: 100%;
       overflow-x: auto;
       scrollbar-width: none;
+    }
+
+    .couple-line.long-line {
+      font-size: clamp(0.66rem, 2.55vw, 0.9rem);
     }
 
     .couple-line::-webkit-scrollbar {
       display: none;
     }
 
-    .family-wrap-text {
-      font-size: 0.94rem;
-      font-weight: 600;
-      color: var(--ink);
-      line-height: 1.75;
+    .dia {
+      display: inline-block;
+      color: var(--gold-rich);
+      font-size: 0.82em;
+      margin-right: 4px;
+      vertical-align: middle;
     }
 
     .vinit-box {
@@ -1270,13 +1275,11 @@
         <span><span class="num">3</span> फाल्गुन <span class="num">2083</span></span>
         <span class="dot">•</span>
         <span><span class="num">15</span> फेब्रुअरी <span class="num">2027</span></span>
-        <span class="dot">•</span>
-        <span class="num">06:00 PM</span>
       </div>
 
       <!-- Live NST Date-Only Countdown -->
       <div class="countdown-box" aria-live="polite">
-        <div class="countdown-label">शुभ विवाहको प्रतीक्षा (नेपाली समय)</div>
+        <div class="countdown-label">शुभ विवाहको प्रतीक्षा</div>
         <div class="countdown-grid">
           <div class="cd-unit">
             <span class="cd-val num" id="cdMonths">0</span>
@@ -1319,7 +1322,6 @@
           <h3 class="event-name">मेहन्दी</h3>
           <div class="event-bs"><span class="num">1</span> फाल्गुन <span class="num">2083</span></div>
           <div class="event-ad"><span class="num">13</span> फेब्रुअरी <span class="num">2027</span></div>
-          <span class="event-time">दिउँसो <span class="num">02:00</span> बजे</span>
         </article>
 
         <article class="event-card" data-pop style="transition-delay: 0.08s">
@@ -1327,7 +1329,6 @@
           <h3 class="event-name">हल्दी / संगीत</h3>
           <div class="event-bs"><span class="num">2</span> फाल्गुन <span class="num">2083</span></div>
           <div class="event-ad"><span class="num">14</span> फेब्रुअरी <span class="num">2027</span></div>
-          <span class="event-time">साँझ <span class="num">05:00</span> बजे</span>
         </article>
 
         <article class="event-card featured" data-pop style="transition-delay: 0.14s">
@@ -1335,7 +1336,6 @@
           <h3 class="event-name">जन्ती प्रस्थान</h3>
           <div class="event-bs"><span class="num">3</span> फाल्गुन <span class="num">2083</span></div>
           <div class="event-ad"><span class="num">15</span> फेब्रुअरी <span class="num">2027</span></div>
-          <span class="event-time">साँझ <span class="num">06:00</span> बजे</span>
         </article>
 
         <article class="event-card" data-pop style="transition-delay: 0.2s">
@@ -1343,7 +1343,6 @@
           <h3 class="event-name">प्रतिभोज</h3>
           <div class="event-bs"><span class="num">4</span> फाल्गुन <span class="num">2083</span></div>
           <div class="event-ad"><span class="num">16</span> फेब्रुअरी <span class="num">2027</span></div>
-          <span class="event-time">दिउँसो <span class="num">12:00</span> बजे</span>
         </article>
       </div>
     </section>
@@ -1361,8 +1360,8 @@
           <span class="family-relation">बाजे बज्यै:</span>
           <span class="family-role">श्रीमान/श्रीमती</span>
           <div class="couple-lines">
-            <div class="couple-line">[बादूरे परी किरमुली परी]</div>
-            <div class="couple-line">[मदन परी दुरा परी]</div>
+            <div class="couple-line"><span class="dia">◆</span>{बादूरे परी किरमुली परी}</div>
+            <div class="couple-line"><span class="dia">◆</span>{मदन परी दुरा परी}</div>
           </div>
         </div>
 
@@ -1370,10 +1369,10 @@
           <span class="family-relation">ठुलाबुवा ठुलीआमा:</span>
           <span class="family-role">श्रीमान/श्रीमती</span>
           <div class="couple-lines">
-            <div class="couple-line">[गोविन्द परी सेतु देवी परी]</div>
-            <div class="couple-line">[देउले परी गंगा परी]</div>
-            <div class="couple-line">[गंगाराम परी राधा परी]</div>
-            <div class="couple-line">[शांति परी]</div>
+            <div class="couple-line"><span class="dia">◆</span>{गोविन्द परी सेतु देवी परी}</div>
+            <div class="couple-line"><span class="dia">◆</span>{देउले परी गंगा परी}</div>
+            <div class="couple-line"><span class="dia">◆</span>{गंगाराम परी राधा परी}</div>
+            <div class="couple-line"><span class="dia">◆</span>{शांति परी}</div>
           </div>
         </div>
 
@@ -1381,10 +1380,10 @@
           <span class="family-relation">काका काकी:</span>
           <span class="family-role">श्रीमान/श्रीमती</span>
           <div class="couple-lines">
-            <div class="couple-line">[किशन परी जानकी परी]</div>
-            <div class="couple-line">[बिनोद परी लक्ष्मी परी]</div>
-            <div class="couple-line">[जितेंद्र परी सुमन परी]</div>
-            <div class="couple-line">[गोलू परी मंजू परी]</div>
+            <div class="couple-line"><span class="dia">◆</span>{किशन परी जानकी परी}</div>
+            <div class="couple-line"><span class="dia">◆</span>{बिनोद परी लक्ष्मी परी}</div>
+            <div class="couple-line"><span class="dia">◆</span>{जितेंद्र परी सुमन परी}</div>
+            <div class="couple-line"><span class="dia">◆</span>{गोलू परी मंजू परी}</div>
           </div>
         </div>
 
@@ -1392,13 +1391,14 @@
           <span class="family-relation">दाई भाऊजु:</span>
           <span class="family-role">श्रीमान/श्रीमती</span>
           <div class="couple-lines">
-            <div class="couple-line">[नरेंद्र परी संगीता परी]</div>
-            <div class="couple-line">[दीपक परी निशा परी]</div>
-            <div class="couple-line">[राजू परी रतना परी]</div>
-            <div class="couple-line">[विशाल परी ममता परी]</div>
-            <div class="couple-line">[कल्कि परी गीता परी]</div>
-            <div class="couple-line">[धर्मा परी गुड़िया परी]</div>
-            <div class="couple-line">[अनिल परी विमिता परी]</div>
+            <div class="couple-line"><span class="dia">◆</span>{नरेंद्र परी संगीता परी}</div>
+            <div class="couple-line"><span class="dia">◆</span>{दीपक परी निशा परी}</div>
+            <div class="couple-line"><span class="dia">◆</span>{राजू परी रतना परी}</div>
+            <div class="couple-line"><span class="dia">◆</span>{विशाल परी ममता परी}</div>
+            <div class="couple-line"><span class="dia">◆</span>{कल्कि परी गीता परी}</div>
+            <div class="couple-line"><span class="dia">◆</span>{धर्म परी गुड़िया परी}</div>
+            <div class="couple-line"><span class="dia">◆</span>{अनिल परी विमिता परी}</div>
+            <div class="couple-line"><span class="dia">◆</span>{अरुण परी}</div>
           </div>
         </div>
 
@@ -1406,32 +1406,34 @@
           <span class="family-relation">दीदी भिनाजू:</span>
           <span class="family-role">श्रीमान/श्रीमती</span>
           <div class="couple-lines">
-            <div class="couple-line">{रामदेवी / कालू}</div>
-            <div class="couple-line">{रजनी / अमित}</div>
-            <div class="couple-line">{जानकी / लोकेश}</div>
-            <div class="couple-line">{भारती / विक्की}</div>
-            <div class="couple-line">{प्रियंका / गणेश}</div>
-            <div class="couple-line">{ज्योति / महेश}</div>
+            <div class="couple-line"><span class="dia">◆</span>{रामदेवी / कालू}</div>
+            <div class="couple-line"><span class="dia">◆</span>{रजनी / अमित}</div>
+            <div class="couple-line"><span class="dia">◆</span>{जानकी / लोकेश}</div>
+            <div class="couple-line"><span class="dia">◆</span>{भारती / विक्की}</div>
+            <div class="couple-line"><span class="dia">◆</span>{प्रियंका / गणेश}</div>
+            <div class="couple-line"><span class="dia">◆</span>{ज्योति / महेश}</div>
           </div>
         </div>
 
         <div class="family-card" data-pop>
           <span class="family-relation">बहिनी ज्वाई:</span>
           <div class="couple-lines">
-            <div class="couple-line">{अमीशा / गौरब}</div>
+            <div class="couple-line"><span class="dia">◆</span>{अमीशा / गौरब}</div>
           </div>
         </div>
 
         <div class="family-card" data-pop>
-          <span class="family-relation">दाई-भाईहरू:</span>
+          <span class="family-relation">भाईहरू:</span>
           <div class="couple-lines">
-            <div class="couple-line">{अरुण,रूपेश,अमन}</div>
+            <div class="couple-line"><span class="dia">◆</span>{रूपेश, अमन}</div>
           </div>
         </div>
 
         <div class="family-card" data-pop>
           <span class="family-relation">भतीजा/भतीजी:</span>
-          <div class="family-wrap-text">{आदिती,आशीष,आयुष, पियूष,जपेश,प्रीति,आनंदी, रियांश,कबीर,अनमोल}</div>
+          <div class="couple-lines">
+            <div class="couple-line long-line"><span class="dia">◆</span>{आदिती, आशीष, आयुष, पियूष, जपेश, प्रीति, आनंदी, रियांश, कबीर, अनमोल}</div>
+          </div>
         </div>
       </div>
 
@@ -1963,3 +1965,4 @@
   </script>
 </body>
 </html>
+```
